@@ -129,6 +129,8 @@ The FEM displacement was 0.46772 in, approximately 11.1% higher than the hand-ca
 
 The improved wrench was designed in Fusion 360 using dimensions determined through MATLAB design iterations. Fillets were added near the drive and the transition between the head and handle to reduce stress concentrations.
 
+The lever arm was increased to 20 inches, and the handle width and thickness were selected as 0.26 inches and 0.73 inches through MATLAB design iterations. Increasing the lever arm and reducing the width in the bending direction increased deflection and sensitivity. The thickness was selected to maintain the required safety factors, while fillets were added to reduce stress concentrations near the head and drive.
+
 <figure><a href="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}"><img src="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}" alt="Dimensioned Fusion 360 drawing of the improved wrench" loading="lazy"></a><figcaption>Dimensioned drawing of the improved torque wrench. All dimensions are in inches. Select the image to view it full size.</figcaption></figure>
 
 | Parameter | Value |
@@ -322,7 +324,7 @@ I would consult experienced engineers, machinists, and material suppliers. I wou
 
 **4. Why do you think lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
-Lifelong learning is essential because engineering technologies, materials, and manufacturing processes are constantly evolving. Throughout my career, I plan to continue learning through hands-on projects, professional development opportunities, and collaboration with experienced engineers.
+Lifelong learning is essential because engineering technologies, materials, and manufacturing processes are constantly evolving. This project demonstrated how analytical calculations, CAD, material selection, and simulation must work together to develop a successful design. Throughout my career, I plan to continue developing my skills through hands-on projects, learning new engineering tools, and collaborating with experienced engineers.
 
 </div>
 
