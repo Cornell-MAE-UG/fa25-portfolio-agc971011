@@ -1,33 +1,73 @@
 ---
-layout: project
+layout: default
 title: Beam Torque Wrench Design
 description: MAE 3270 final design project comparing a baseline beam wrench with an improved design
 image: /assets/images/torque-wrench-assets/improved-cad-drawing.png
-imagealt: Dimensioned drawing of the improved beam torque wrench
-technologies: [MATLAB, Fusion 360, ANSYS, Mechanical Design]
 ---
 
 <style>
-.wrench-project { clear: both; }
-.wrench-project h2 { margin-top: 2rem; }
-.wrench-project h3 { margin-top: 1.6rem; }
-.wrench-project h4 { margin-top: 1.3rem; }
-.wrench-project figure { margin: 1.25rem 0 1.75rem; }
-.wrench-project figure img { display: block; width: 100%; height: auto; }
-.wrench-project figcaption { margin-top: .4rem; color: #555; font-size: .92rem; }
-.wrench-project table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1rem 0; }
-.wrench-project th, .wrench-project td { padding: .4rem .65rem; border: 1px solid #d8dce4; vertical-align: top; }
-.wrench-project th { background: #eef0f5; }
-.wrench-project .equation { padding: .8rem 1rem; background: #eef0f5; border-radius: 6px; overflow-x: auto; }
-.wrench-project details { margin: 1rem 0; }
-.wrench-project summary { cursor: pointer; font-weight: 700; }
-.wrench-project pre { overflow-x: auto; padding: 1rem; }
+main.container { max-width: 1080px; }
+.wrench-alt { color: #273244; }
+.wrench-alt .hero { display: grid; grid-template-columns: 1fr 1.05fr; overflow: hidden; border-radius: 14px; background: #27334c; color: #fff; }
+.wrench-alt .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(1.5rem, 4vw, 3.3rem); }
+.wrench-alt .eyebrow { color: #c5d3ee; font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.wrench-alt .hero h1 { margin: .6rem 0 1rem; color: #fff; font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.12; }
+.wrench-alt .hero-copy p { margin-bottom: .5rem; color: #edf1f8; }
+.wrench-alt .hero-image { display: flex; align-items: center; padding: 1.1rem; background: #e9edf4; }
+.wrench-alt .hero-image img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.wrench-alt .overview { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 1rem 0 1.5rem; overflow: hidden; border: 1px solid #dce2ec; border-radius: 10px; background: #dce2ec; }
+.wrench-alt .overview div { padding: 1rem 1.25rem; background: #fff; }
+.wrench-alt .overview span { display: block; color: #5c6b80; font-size: .82rem; }
+.wrench-alt .overview strong { color: #27334c; font-size: 1.13rem; }
+.wrench-alt .section-nav { display: flex; flex-wrap: wrap; gap: .65rem; margin: 0 0 1.6rem; }
+.wrench-alt .section-nav a { padding: .5rem .9rem; border: 1px solid #d3dbe8; border-radius: 999px; background: #fff; color: #344b70; font-weight: 700; font-size: .9rem; text-decoration: none; }
+.wrench-alt .section-nav a:hover, .wrench-alt .section-nav a:focus-visible { background: #e8eef8; text-decoration: underline; }
+.wrench-alt .content { padding: clamp(1.25rem, 4vw, 3rem); border: 1px solid #e0e5ee; border-radius: 14px; background: #fff; }
+.wrench-alt .content > h2 { margin: 2.6rem 0 1.25rem; padding-bottom: .8rem; border-bottom: 2px solid #d5deec; color: #273b5c; font-size: clamp(1.55rem, 3vw, 2rem); }
+.wrench-alt .content > h2:first-child { margin-top: 0; }
+.wrench-alt h3 { margin: 2rem 0 1rem; color: #354e73; font-size: 1.4rem; }
+.wrench-alt h4 { margin: 1.7rem 0 .8rem; color: #273244; font-size: 1.12rem; }
+.wrench-alt p { line-height: 1.7; }
+.wrench-alt figure { margin: 1.5rem 0 2rem; padding: .65rem; border: 1px solid #e1e6ee; border-radius: 10px; background: #f7f9fc; }
+.wrench-alt figure img { display: block; width: 100%; height: auto; border-radius: 5px; }
+.wrench-alt figcaption { padding: .7rem .3rem .2rem; color: #536176; font-size: .9rem; line-height: 1.5; }
+.wrench-alt table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.2rem 0; font-size: .95rem; }
+.wrench-alt th, .wrench-alt td { padding: .65rem .8rem; border: 1px solid #dfe5ee; vertical-align: top; }
+.wrench-alt th { background: #eaf0f8; color: #273b5c; }
+.wrench-alt tbody tr:nth-child(even) { background: #f8fafd; }
+.wrench-alt .equation { margin: 1.2rem 0; padding: 1rem 1.2rem; border-left: 4px solid #7089af; border-radius: 0 6px 6px 0; background: #f1f5fa; line-height: 1.9; overflow-x: auto; }
+.wrench-alt details { margin: 1.3rem 0; padding: .9rem 1rem; border: 1px solid #dce3ed; border-radius: 8px; background: #f8fafd; }
+.wrench-alt summary { cursor: pointer; color: #344b70; font-weight: 700; }
+.wrench-alt pre { overflow-x: auto; padding: 1rem; }
+.wrench-alt .return { display: inline-block; margin: 1.5rem 0 0; font-weight: 700; color: #344b70; }
+@media (max-width: 700px) {
+  .wrench-alt .hero { grid-template-columns: 1fr; }
+  .wrench-alt .hero-image { padding-top: 0; }
+  .wrench-alt .overview { grid-template-columns: 1fr; }
+}
 </style>
 
-<div class="wrench-project" markdown="1">
-
-**Asher Ciardiello** · Cornell University MAE 3270 · Fall 2026  
-Completed independently.
+<div class="wrench-alt">
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Cornell University · MAE 3270 · Fall 2026</span>
+      <h1>Beam Torque Wrench Design</h1>
+      <p>Asher Ciardiello</p>
+      <p>Completed independently.</p>
+    </div>
+    <div class="hero-image"><img src="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}" alt="Dimensioned drawing of the improved beam torque wrench"></div>
+  </div>
+  <div class="overview" aria-label="Project details">
+    <div><span>Rated torque</span><strong>600 in·lbf</strong></div>
+    <div><span>Selected material</span><strong>AISI 4340 steel</strong></div>
+    <div><span>Improved FEM deflection</span><strong>2.377 in</strong></div>
+  </div>
+  <nav class="section-nav" aria-label="Project sections">
+    <a href="#the-baseline-design">Baseline design</a>
+    <a href="#my-improved-design">Improved design</a>
+    <a href="#reflection">Reflection</a>
+  </nav>
+  <div class="content" markdown="1">
 
 ## 5.1 The Baseline Design
 
@@ -89,7 +129,7 @@ The FEM displacement was 0.46772 in, approximately 11.1% higher than the hand-ca
 
 The improved wrench was designed in Fusion 360 using dimensions determined through MATLAB design iterations. Fillets were added near the drive and the transition between the head and handle to reduce stress concentrations.
 
-<figure><a href="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}"><img src="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}" alt="Dimensioned Fusion 360 drawing of the improved wrench" loading="lazy"></a><figcaption>Dimensioned drawing of the improved torque wrench. Select the image to view it full size.</figcaption></figure>
+<figure><a href="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}"><img src="{{ '/assets/images/torque-wrench-assets/improved-cad-drawing.png' | relative_url }}" alt="Dimensioned Fusion 360 drawing of the improved wrench" loading="lazy"></a><figcaption>Dimensioned drawing of the improved torque wrench. All dimensions are in inches. Select the image to view it full size.</figcaption></figure>
 
 | Parameter | Value |
 |---|---:|
@@ -144,9 +184,12 @@ The assumed crack depth is 0.04 in, with a crack geometry factor of 1.12 as a fi
 |---|---:|---:|
 | Deflection | 2.4694 in | ≥ 1 in |
 | Maximum normal stress | 72.951 ksi | — |
-| Yield safety factor | 2.7141 | ≥ 2 |
-| Fracture safety factor | 2.6706 | ≥ 2 |
-| Fatigue safety factor | 1.5106 | ≥ 1.5 |
+
+| Safety factor | Analytical | Requirement |
+|---|---:|---:|
+| Yield | 2.7141 | ≥ 2 |
+| Fracture | 2.6706 | ≥ 2 |
+| Fatigue | 1.5106 | ≥ 1.5 |
 
 The analytical design satisfies all four requirements using midpoint material properties.
 
@@ -235,6 +278,8 @@ The maximum normal stress occurs near the transition between the handle and the 
 
 The minimum compressive normal stress from FEM was −69.548 ksi.
 
+<div class="equation"><strong>Torque wrench sensitivity:</strong> S = δ/T = 2.377/600 = 0.003962 in/(in·lbf)</div>
+
 <figure><a href="{{ '/assets/images/torque-wrench-assets/improved-directional-deformation.png' | relative_url }}"><img src="{{ '/assets/images/torque-wrench-assets/improved-directional-deformation.png' | relative_url }}" alt="Directional deformation contour for the improved wrench" loading="lazy"></a><figcaption>Directional deformation of the improved wrench at the rated load.</figcaption></figure>
 
 The FEM results are consistent with the hand calculations. The improved design deflects 2.377 in, exceeding the 1 in minimum. Compared with the baseline, it has higher deflection and lower maximum normal stress.
@@ -279,4 +324,7 @@ I would consult experienced engineers, machinists, and material suppliers. I wou
 
 Lifelong learning is essential because engineering technologies, materials, and manufacturing processes are constantly evolving. Throughout my career, I plan to continue learning through hands-on projects, professional development opportunities, and collaboration with experienced engineers.
 
+</div>
+
+  <a class="return" href="{{ '/projects/' | relative_url }}">Back to Projects</a>
 </div>
